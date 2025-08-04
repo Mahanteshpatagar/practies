@@ -1,0 +1,232 @@
+*{  margin: 0;
+    font-family: Arial;
+    border:border-box;
+}
+
+.heading{
+    background-color: rgba(183, 184, 185, 0.882);
+    width: 1800px;
+    height: 80px;
+    display: flex;
+    
+}
+
+
+
+
+.circal{
+    width: 40px;
+    height: 40px;
+    background-color: rgb(222, 228, 233);
+    border-radius: 40px;
+    margin-top: 20px;
+    margin-left: 170px;
+
+}
+.circalone{
+    width: 40px;
+    height: 40px;
+    background-color: rgb(28, 132, 223);
+    border-radius: 40px;
+    margin-top: 20px;
+    
+}
+.circaltwo{
+    width: 40px;
+    height: 40px;
+    background-color: rgb(222,228,223);
+    border-radius: 40px;
+    margin-top: 20px;
+}
+
+.line{
+    width: 100px;
+    height: 3px;
+    background-color: rgb(10, 10, 10);
+    margin-top: 40px;
+}
+.lineone{
+    width: 100px;
+    height: 3px;
+    background-color: rgb(17, 17, 17);
+    margin-top: 40px;
+
+}
+
+.ch{
+    margin-left: 1700px;
+    font-size: 30px;
+    color: blue;
+    margin-bottom: 20px;
+}
+.address{
+    margin-top: 30px;
+    margin-left: 30px;
+    font-size: 20px;
+
+}
+
+.box{
+    width: 1800px;
+    height: 200px;
+    background-color: rgb(174, 174, 167);
+    margin-top: 30px;
+    display: flex;
+}
+
+
+.picture{
+    width: 150px;
+    height: 80px;
+    background-color: rgb(247, 251, 248);
+    margin-top: 20px;
+    margin-left: 40px;
+
+
+
+}
+.outy{ 
+    width: 100px;
+    height: 30px;
+    background-color: rgb(250, 251, 252);
+    margin-top: 100px;
+    margin-left: 20px;
+
+
+}
+
+
+.detailss{
+    font-size: 25px;
+    margin-left: 400px;
+
+}
+.price{
+    width: 400px;
+    height: 200px;
+    background-color: antiquewhite;
+    margin-top: 50px;
+    margin-left: 600px;
+    border-radius: 4px;
+}
+.boxaa{
+    font-size: 20px;
+    margin-left: 40px;
+    margin-top: 20px;
+
+
+
+}
+.boxbb{
+    width: 400px;
+    height: 3px;
+    background-color: black;
+
+}
+.boxcc{
+    margin-top: 20px;
+
+}
+.boxdd{
+    margin-top: 20px;
+
+}
+.boxee{
+    margin-top: 20px;
+
+}
+.boxff{
+    width: 400px;
+    height: 3px;
+    background-color: black;
+
+
+}
+.boxgg{
+    
+    margin-bottom: 10px;
+}
+.boxhhh{
+    margin-left: 350px;
+    margin-top: 10px;
+   
+}
+.svae{
+    width: 270px;
+    height: 30px;
+    background-color: rgb(91, 140, 91);
+    margin-top: 10px;
+    margin-left: 670px;
+    border-radius: 6px;
+
+}
+.text{
+    font-style: bold;
+    margin-left: 30px;
+    font-size: 20px;
+   
+}
+.container{
+    width: 1800px;
+    height: 150px;
+    background-color: rgb(134, 138, 141);
+    margin-top: 70px;
+    display: flex;
+}
+.amout{
+    font-size: 30px;
+    margin-left: 10px;
+
+}
+.detal{
+    font-size: 30px;
+    margin-left: 600px;
+    margin-top: 40px;
+    color: blue;
+
+}
+.order{
+    width: 200px;
+    height: 50px;
+    background-color: rgb(226, 195, 14);
+    margin-left: 500px;
+    margin-top: 40px;
+    font-size: 20px;
+   
+
+
+}
+.tec{
+    font-size: 20px;
+    margin-left: 20px;
+    margin-top: 10px;
+}
+.ter{
+    color: rgb(6, 134, 36);
+    margin-top: 10px;
+    margin-left: 20px;
+}
+
+.icone{
+    font-size: 30px;
+    margin-top: 30px;
+    margin-left: 30px;
+}
+.check{
+    margin-left: 5px;
+    margin: 10px;
+}
+.vv{
+    margin: 10px;
+    margin-left: 15px;
+}
+.nn{
+    margin: 10px;
+    margin-left: 15px;
+}
+.jj{
+    margin-left: 1000px;
+    font-size: 30px;
+    font-style: bold;
+    color: black;
+}

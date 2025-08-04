@@ -1,0 +1,66 @@
+.container {
+  height: 800px;
+  display: flex;
+  flex-direction: column;
+}
+
+.header, .categories, .footer, .shop-section, .shop-images, .shop-actions {
+  padding: 10px;
+  border: 1px solid red;
+}
+
+.flex-row {
+  display: flex;
+}
+
+.flex-1 {
+  flex: 1;
+}
+
+.category {
+  flex: 1;
+  text-align: center;
+  padding: 5px 0;
+  border: 1px solid red;
+}
+
+.shop-section {
+  display: flex;
+  flex: 1;
+}
+
+.shop-left {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.shop-box-row {
+  display: flex;
+  gap: 10px;
+}
+
+.shop-box {
+  background: #eee;
+  border: 1px solid red;
+  padding: 10px;
+  text-align: center;
+  min-width: 60px;
+}
+
+.shop-main {
+  flex: 2;
+  border: 1px solid red;
+  padding: 10px;
+}
+
+.shop-images {
+  display: flex;
+  flex-direction: column;
+}
+
+.shop-actions {
+  display: flex;
+  gap: 10px;
+}
